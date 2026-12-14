@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "listingkit"
+version = "0.1.0"
+description = "Multi-platform product listing checks and draft packs for small merchants (Pinduoduo / Taobao / Douyin / self-built mall)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["Pillow>=9"]
+
+[project.scripts]
+listingkit = "listingkit.cli:main"
+
+[tool.setuptools]
+packages = ["listingkit"]
